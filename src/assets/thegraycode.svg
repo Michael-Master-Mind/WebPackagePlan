@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#9B7CE6" />
+      <stop offset="1" stop-color="#7CE7B7" />
+    </linearGradient>
+  </defs>
+  <rect width="300" height="80" rx="12" fill="#071024" />
+  <g transform="translate(14,10)">
+    <rect width="60" height="60" rx="10" fill="url(#g)" />
+    <text x="30" y="40" text-anchor="middle" fill="#071024" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="28">TG</text>
+    <text x="100" y="44" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="20">TheGrayCode</text>
+  </g>
+</svg>
